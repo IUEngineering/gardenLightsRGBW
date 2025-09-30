@@ -66,24 +66,6 @@
 			(pin input line
 				(at -10.16 -5.08 0)
 				(length 2.54)
-				(name "EN"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "19"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -10.16 -8.89 0)
-				(length 2.54)
 				(name "SDA"
 					(effects
 						(font
@@ -100,7 +82,7 @@
 				)
 			)
 			(pin input line
-				(at -10.16 -11.43 0)
+				(at -10.16 -7.62 0)
 				(length 2.54)
 				(name "SCL"
 					(effects
@@ -118,7 +100,7 @@
 				)
 			)
 			(pin input line
-				(at -10.16 -17.78 0)
+				(at -10.16 -13.97 0)
 				(length 2.54)
 				(name "ADDR0"
 					(effects
@@ -136,7 +118,7 @@
 				)
 			)
 			(pin input line
-				(at -10.16 -20.32 0)
+				(at -10.16 -16.51 0)
 				(length 2.54)
 				(name "ADDR1"
 					(effects
@@ -154,7 +136,7 @@
 				)
 			)
 			(pin input line
-				(at -10.16 -26.67 0)
+				(at -10.16 -22.86 0)
 				(length 2.54)
 				(name "VCAP"
 					(effects
@@ -172,7 +154,7 @@
 				)
 			)
 			(pin input line
-				(at -10.16 -33.02 0)
+				(at -10.16 -29.21 0)
 				(length 2.54)
 				(name "IREF"
 					(effects
@@ -182,6 +164,24 @@
 					)
 				)
 				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -33.02 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
 					(effects
 						(font
 							(size 1.27 1.27)
